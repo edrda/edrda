@@ -1,83 +1,161 @@
-<img align="center" height="180" src="/header-img.png"  />
+<div align="center">
 
-<h2 align="left">fique à vontade 🤙</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:292524,50:8F6658,100:C69A83&height=140&section=header&text=Eduarda%20Louren%C3%A7o&fontSize=42&fontColor=FAF8F6&fontAlignY=45&desc=Front-End%20Developer%20%7C%20Building%20digital%20experiences&descSize=13&descAlignY=72&descColor=F4E9E3" />
 
+<br/>
 
+<a href="https://eduarda-dev.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-8F6658?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/SEU-LINKEDIN/">
+  <img src="https://img.shields.io/badge/LINKEDIN-6F91A8?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:edrda-dev@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-BB927D?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-###
+<br/><br/>
 
-<h3 align="left">👩‍💻 about me</h3>
+<em>Turning ideas into thoughtful digital experiences.</em>
 
-###
+</div>
 
-<p align="left">my name's Eduarda, i'm 28 and i'm from Brazil<br><br>- 💼 i've been working as a front-end developer for 4+ years<br>- ⚡ i've been working with frameworks as Vuejs and Angular using Typescript<br>- 📱 i've also been working with Svelte<br>- ✒️ i'm an aspiring ui designer, i love creating new interfaces<br>- 🧩 my pronouns are she/her</p>
-
-###
+---
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/eduarda-lourenco/" target="_blank" style="text-decoration:none !important;" >
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="mailto:edrda.dev@gmail.com" target="_blank" style="text-decoration:none !important;">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
+
+### `01`   ABOUT ME
+
 </div>
 
-###
+I'm a **Front-End Developer** with 5+ years of experience building, maintaining and evolving web applications.
 
-<img align="right" height="280" src="https://assets.promptbase.com/DALLE_IMAGES%2FqjswTly90VT14YruHimAEmGif2P2%2Fresized%2F1719347180269d_w_800x800.webp?alt=media&token=c82391dd-0e5a-48b6-b918-5447c34b992f"  />
+I enjoy creating interfaces that combine **good design, solid architecture and great user experience**.
 
-###
+My journey goes beyond writing code: I love understanding problems, exploring solutions and turning ideas into functional products.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/svelte/svelte-original.svg" height="40" alt="svelte logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="40" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="60" alt="tailwindcss logo"  />
-  
+- 🎨 Interested in UX/UI, design systems and accessibility.
+- 🧩 Passionate about reusable components and clean architecture.
+- ⚡ Always exploring new technologies and better ways to build.
+- 🤖 Exploring AI-assisted development and agentic workflows.
+
+---
+
+<div align="center">
+
+### `02`   TECH STACK
+
+<em>Technologies I work with and continuously explore.</em>
+
+<br/>\<br/>
+
+**FRONT-END**
+
+<img src="https://skillicons.dev/icons?i=vue,angular,react,svelte,js,ts,html,css&theme=light" />
+
+<br/><br/>
+
+**STYLING & UI**
+
+<img src="https://skillicons.dev/icons?i=sass,tailwind,bootstrap,materialui,figma&theme=light" />
+
+<br/><br/>
+
+**BACK-END & DATABASE**
+
+<img src="https://skillicons.dev/icons?i=nodejs,python,php,dotnet,firebase,mysql&theme=light" />
+
+<br/><br/>
+
+**TOOLS & WORKFLOW**
+
+<img src="https://skillicons.dev/icons?i=git,github,vite,githubactions,vscode,playwright&theme=light" />
+
+<br/><br/>
+
+**AI-POWERED DEVELOPMENT**
+
+<br/>
+
+<img src="https://img.shields.io/badge/Claude%20Code-D6B5A5?style=for-the-badge&logo=claude&logoColor=292929" /> <img src="https://img.shields.io/badge/OpenAI%20Codex-B5C8BB?style=for-the-badge&logo=openai&logoColor=292929" /> <img src="https://img.shields.io/badge/GitHub%20Copilot-B9B5D0?style=for-the-badge&logo=githubcopilot&logoColor=292929" />
+
+<br/><br/>
+
+**ALSO WORKED WITH**
+
+Angular Router · RxJS · NgRx · Pinia · jQuery · WordPress · REST APIs · CI/CD
+
 </div>
 
-###
+---
 
-<br clear="both">
-<br clear="both">
+<div align="center">
 
-<!-- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=edrda&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=gruvbox&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=edrda&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=gruvbox&hide_border=false&order=2" height="150" alt="languages graph"  />
- <img src="https://github-profile-trophy.vercel.app?username=edrda&theme=gruvbox&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-</div> -->
+### `03`   FEATURED PROJECTS
 
-###
-<!-- <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/edrda/edrda/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/edrda/edrda/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/edrda/edrda/output/pacman-contribution-graph.svg">
-</picture> -->
+<em>Some ideas turned into code.\</em>
 
-###
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>✳ FisioDoc\</h3>
+
+A digital patient record management application designed for physiotherapy professionals.
+
+<sub>Vue 3 · TypeScript · Firebase · Tailwind CSS\</sub>
+
+<br/><br/>
+
+<a href="[https://github.com/edrda/fisiodoc](https://github.com/edrda/fisiodoc)">VIEW PROJECT ↗</a>
+
+</td> <td width="50%" valign="top">
+
+<h3>◈ Lysto\</h3>
+
+A digital catalog platform for small businesses. Organize products, showcase collections and simplify orders through WhatsApp.
+
+<sub>Vue · TypeScript · Pinia · Firebase\</sub>
+
+<br/><br/>
+
+<a href="[https://github.com/edrda/lysto](https://github.com/edrda/lysto)">VIEW PROJECT ↗</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### `04`   GITHUB ACTIVITY
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=edrda&show_icons=true&hide_border=true&bg_color=00000000&title_color=8F6658&icon_color=BB927D&text_color=777777&include_all_commits=true" /> <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=edrda&layout=compact&hide_border=true&bg_color=00000000&title_color=8F6658&text_color=777777" />
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=edrda&hide_border=true&background=00000000&ring=8F6658&fire=BB927D&currStreakLabel=8F6658&sideLabels=777777&dates=999999" />
+</div>
+
+---
+
+<div align="center">
+
+### LET'S CONNECT
+
+Have an interesting project, an opportunity or just want to exchange ideas?
+
+<br/>
+
+<a href="[https://eduarda-dev.vercel.app/](https://eduarda-dev.vercel.app/)">
+&#x20; <img src="[https://img.shields.io/badge/Explore%20my%20portfolio-8F6658?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Explore%20my%20portfolio-8F6658?style=for-the-badge\&logo=vercel\&logoColor=white)" />
+</a>
+
+<br/><br/>
+
+<sub>Designed with curiosity, built with code. © Eduarda Lourenço</sub>
+
+\</div>
